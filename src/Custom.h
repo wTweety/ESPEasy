@@ -649,7 +649,7 @@ static const char DATA_ESPEASY_DEFAULT_MIN_CSS[] PROGMEM = {
 // #define USES_C010   // Generic UDP
 // #define USES_C011   // Generic HTTP Advanced
 // #define USES_C012   // Blynk HTTP
-// #define USES_C013   // ESPEasy P2P network
+ #define USES_C013   // ESPEasy P2P network
 // #define USES_C014   // homie 3 & 4dev MQTT
 // #define USES_C015   // Blynk
 // #define USES_C016   // Cache controller
